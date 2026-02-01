@@ -1,0 +1,281 @@
+body,
+header,
+nav,
+main,
+footer,
+h1,
+div,
+img,
+ul {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* .page-image {
+    max-width: 40%;
+}
+
+.staff-image {
+    max-width: 20%;
+} */
+
+
+header {
+    bottom: 0%;
+}
+
+header img {
+    /*margin: 0 auto;*/
+}
+
+body {
+    background-color: rgb(102, 204, 243);
+}
+
+p, h1, h2, h3, h4 {
+    text-align: center;
+}
+
+nav {
+    padding: 1.5%;
+    margin-bottom: 0%;
+}
+
+nav ul {
+    list-style-type: none;
+
+}
+
+nav li {
+    display: inline-block;
+    font-size: 1.75em;
+}
+
+nav li a {
+    font-size: 1.5em;
+    text-decoration-style: solid;
+    color: rgb(255, 255, 255);
+}
+
+main {
+    background-color: #fff;
+    padding: 2%;
+    font-size: 1.15em;
+    clear: left;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+}
+
+footer p {
+    font-size: 0.75em;
+    text-align: center;
+    color: #fff;
+    padding: 0 1em;
+
+}
+
+footer p a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/*.topbar {*/
+/*    position: -webkit-sticky;*/
+/*    position: sticky;*/
+/*    background-color: rgb(59, 177, 5);*/
+/*    font-family: 'acmefont', 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;*/
+/*}*/
+
+.mobile-nav a {
+    color: #ffffff;
+    font-family: 'Francois One', sans-serif;
+    text-align: center;
+    font-size: 2em;
+    text-decoration: none;
+    padding: 3%;
+    display: block;
+}
+
+.mobile-nav a.menu-icon {
+    color: #000000;
+    display: block;
+    position: absolute;
+    right: 0%;
+    bottom: 10%;
+}
+
+.mobile {
+    display: block;
+}
+
+.tablet-desktop,
+#menu-links {
+    display: none;
+}
+
+fieldset {
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 2%;
+}
+
+#form {
+    margin-top: 2%;
+    padding: 2%;
+}
+
+#form h2 {
+    text-align: center;
+}
+
+fieldset legend {
+    font-weight: bold;
+    font-size: 1.25em;
+}
+
+label {
+    display: block;
+    padding-top: 3%;
+}
+
+form #submit {
+    margin: 0 auto;
+    border: none;
+    display: block;
+    padding: 2%;
+    background-color: rgb(102, 204, 243);
+    font-size: 1em;
+    border-radius: 10px;
+}
+
+.service-form {
+    display: inline-grid;
+    grid-template-columns: auto;
+}
+
+
+button {
+    font-size: 1.5em;
+    background-color: rgb(102, 204, 243);
+}
+
+button a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+@media screen and (min-width: 630px) {
+
+    .tablet-desktop {
+        display: block;
+    }
+
+    .mobile,
+    .mobile-nav,
+    .mobile-nav a.menu-icon {
+        display: none;
+    }
+
+    header {
+        padding-bottom: 2%;
+    }
+
+    nav li {
+        display: inline-block;
+        border-right: 1px solid #fff;
+    }
+
+    nav li:last-child {
+        border-right: none;
+    }
+
+    nav li a {
+        padding: 0.1em 0.75em;
+        display: block;
+        color: #fff;
+        text-decoration: none;
+    }
+
+    nav {
+        padding: 1%;
+        margin-bottom: 1%;
+    }
+
+    nav ul {
+        list-style-type: none;
+        text-align: center;
+    }
+
+    nav li {
+        font-size: 1.5em;
+        font-family: 'Francois One', sans-serif;
+        border-top: 1px solid #fff;
+    }
+
+    nav li a:hover {
+        color: #0c7e8f;
+        background-color: #fff;
+    }
+
+    main ul {
+        margin: 0 0 4% 10%;
+    }
+
+    p, h1, h2, h3, h4 {
+        text-align: left;
+    }
+
+}
+
+@media screen and (min-width: 1215px) {
+
+    header {
+        width: 25%;
+        float: left;
+        padding-bottom: 0;
+    }
+
+    nav {
+        padding-top: 1%;
+        margin-bottom: 0%;
+    }
+
+    nav li {
+        font-size: 1.3em;
+    }
+
+
+    nav li a:hover {
+        color: #0c7e8f;
+        background-color: #fff;
+    }
+
+    form {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        gap: 20px;
+    }
+
+    fieldset {
+        display: grid;
+        grid-template-columns: auto;
+    }
+
+
+    .grid-content {
+        display: inline-grid;
+        grid-template-columns: auto auto;
+    }
+
+    .page-image {
+        max-width: 50%;
+    }
+}
